@@ -114,6 +114,7 @@ switch (monthNumber) {
   case 10:
   case 11:
     year="куз"
+    break;
   default:
     year="от 1 до 12"   
 
